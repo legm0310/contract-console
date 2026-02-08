@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: light;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(232, 127, 69, 0.12), transparent 55%),
+        radial-gradient(circle at 20% 20%, rgba(124, 185, 162, 0.18), transparent 50%),
+        linear-gradient(135deg, #f6f2ea 0%, #eef4f1 50%, #f6f7f8 100%);
+    min-height: 100vh;
+    color: #0f1628;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(15, 22, 40, 0.08);
+}
+
+.panel-grid {
+    background-image:
+        linear-gradient(rgba(15, 22, 40, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 22, 40, 0.06) 1px, transparent 1px);
+    background-size: 22px 22px;
+    background-position: -1px -1px;
+}
+
+.code {
+    font-family: 'IBM Plex Mono', monospace;
+}
