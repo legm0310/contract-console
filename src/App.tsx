@@ -17,12 +17,14 @@ export default function App() {
         newRpc,
         setNewRpc,
         addRpc,
+        deleteRpc,
         keyList,
         selectedKeyId,
         setSelectedKeyId,
         newKey,
         setNewKey,
         addKey,
+        deleteKey,
         persistKey,
         setPersistKey,
         connection,
@@ -111,6 +113,7 @@ export default function App() {
                     newRpc={newRpc}
                     setNewRpc={setNewRpc}
                     onAddRpc={addRpc}
+                    onDeleteRpc={deleteRpc}
                     rpcStatus={rpcStatus}
                     connectionError={connection.error}
                     onCheckRpc={checkRpc}
@@ -120,6 +123,7 @@ export default function App() {
                     newKey={newKey}
                     setNewKey={setNewKey}
                     onAddKey={addKey}
+                    onDeleteKey={deleteKey}
                     persistKey={persistKey}
                     setPersistKey={setPersistKey}
                     signerError={signerInfo.error}

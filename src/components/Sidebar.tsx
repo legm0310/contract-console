@@ -10,6 +10,7 @@ export type SidebarProps = {
     newRpc: { name: string; url: string };
     setNewRpc: Dispatch<SetStateAction<{ name: string; url: string }>>;
     onAddRpc: () => { ok: true } | { ok: false; error: string };
+    onDeleteRpc: (id: string) => void;
     rpcStatus: string;
     connectionError: string;
     onCheckRpc: () => void;
@@ -19,6 +20,7 @@ export type SidebarProps = {
     newKey: { label: string; privateKey: string };
     setNewKey: Dispatch<SetStateAction<{ label: string; privateKey: string }>>;
     onAddKey: () => { ok: true } | { ok: false; error: string };
+    onDeleteKey: (id: string) => void;
     persistKey: boolean;
     setPersistKey: (value: boolean) => void;
     signerError: string;
@@ -48,6 +50,7 @@ export default function Sidebar({
     newRpc,
     setNewRpc,
     onAddRpc,
+    onDeleteRpc,
     rpcStatus,
     connectionError,
     onCheckRpc,
@@ -57,6 +60,7 @@ export default function Sidebar({
     newKey,
     setNewKey,
     onAddKey,
+    onDeleteKey,
     persistKey,
     setPersistKey,
     signerError,
@@ -311,11 +315,11 @@ export default function Sidebar({
                                 }`}
                             >
                                 <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-                                    <div className="min-w-0">
+                                    <div className="flex-1 min-w-[6rem]">
                                         <p className="text-sm font-semibold text-ink-900">{contract.name}</p>
                                         <p className="code break-all text-xs text-ink-500">{contract.address}</p>
                                     </div>
-                                    <div className="flex flex-wrap gap-2">
+                                    <div className="flex flex-col justify-end gap-2 md:ml-auto md:w-auto">
                                         <button
                                             className="rounded-full border border-ink-200 px-3 py-1 text-xs"
                                             onClick={() => onSelectContract(contract.id)}
