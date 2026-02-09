@@ -227,6 +227,8 @@ export default function Sidebar({
                                 onChange={(event) => setPersistKey(event.target.checked)}
                             />
                             브라우저에 저장
+                            <br />
+                            (개발용 - 운영키 저장 시 주의)
                         </label>
                     </div>
                     <div className="mt-4 grid gap-3">
